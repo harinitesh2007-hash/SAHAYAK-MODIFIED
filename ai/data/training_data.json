@@ -1,0 +1,870 @@
+[
+  {
+    "text": "Hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hi",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hey",
+    "intent": "greeting"
+  },
+  {
+    "text": "Good morning",
+    "intent": "greeting"
+  },
+  {
+    "text": "Good evening",
+    "intent": "greeting"
+  },
+  {
+    "text": "Namaste",
+    "intent": "greeting"
+  },
+  {
+    "text": "Namaskar",
+    "intent": "greeting"
+  },
+  {
+    "text": "Namaskara",
+    "intent": "greeting"
+  },
+  {
+    "text": "Vanakkam",
+    "intent": "greeting"
+  },
+  {
+    "text": "Adaab",
+    "intent": "greeting"
+  },
+  {
+    "text": "Salaam",
+    "intent": "greeting"
+  },
+  {
+    "text": "Sat sri akal",
+    "intent": "greeting"
+  },
+  {
+    "text": "Namaste SAHAYAK",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hello bhai",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hi anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "Namaskara, yen samachara",
+    "intent": "greeting"
+  },
+  {
+    "text": "Vanakkam, epdi irukeenga",
+    "intent": "greeting"
+  },
+  {
+    "text": "Namaste ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hey assistant",
+    "intent": "greeting"
+  },
+  {
+    "text": "Kem cho",
+    "intent": "greeting"
+  },
+  {
+    "text": "Pranam",
+    "intent": "greeting"
+  },
+  {
+    "text": "Assalamu alaikum",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hi there, can you hear me",
+    "intent": "greeting"
+  },
+  {
+    "text": "Who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "What is your name?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Tell me about yourself",
+    "intent": "introduce"
+  },
+  {
+    "text": "What can you do?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Are you an AI assistant?",
+    "intent": "introduce"
+  },
+  {
+    "text": "What is SAHAYAK?",
+    "intent": "introduce"
+  },
+  {
+    "text": "How can you help citizens?",
+    "intent": "introduce"
+  },
+  {
+    "text": "SAHAYAK kya karta hai?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Nee yaaru?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Aap kaun ho?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Tum kya kar sakte ho?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Can you help with government services?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Are you a chatbot?",
+    "intent": "introduce"
+  },
+  {
+    "text": "What services do you support?",
+    "intent": "introduce"
+  },
+  {
+    "text": "Help me",
+    "intent": "help"
+  },
+  {
+    "text": "I need some help",
+    "intent": "help"
+  },
+  {
+    "text": "Can you guide me?",
+    "intent": "help"
+  },
+  {
+    "text": "I don't understand this process",
+    "intent": "help"
+  },
+  {
+    "text": "Please explain step by step",
+    "intent": "help"
+  },
+  {
+    "text": "What should I do next?",
+    "intent": "help"
+  },
+  {
+    "text": "Guide me through this",
+    "intent": "help"
+  },
+  {
+    "text": "Anna help maadi",
+    "intent": "help"
+  },
+  {
+    "text": "Nanage help beku",
+    "intent": "help"
+  },
+  {
+    "text": "Mujhe madad chahiye",
+    "intent": "help"
+  },
+  {
+    "text": "Thoda guide kar do",
+    "intent": "help"
+  },
+  {
+    "text": "En madbeku?",
+    "intent": "help"
+  },
+  {
+    "text": "How do I start?",
+    "intent": "help"
+  },
+  {
+    "text": "Please assist me",
+    "intent": "help"
+  },
+  {
+    "text": "Can you explain this simply?",
+    "intent": "help"
+  },
+  {
+    "text": "Yen madodu gothilla",
+    "intent": "help"
+  },
+  {
+    "text": "Help cheyyamo",
+    "intent": "help"
+  },
+  {
+    "text": "Konjam help pannunga",
+    "intent": "help"
+  },
+  {
+    "text": "Mujhe samajh nahi aa raha",
+    "intent": "help"
+  },
+  {
+    "text": "Thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "Thanks a lot",
+    "intent": "thanks"
+  },
+  {
+    "text": "Thank you so much",
+    "intent": "thanks"
+  },
+  {
+    "text": "Dhanyavad",
+    "intent": "thanks"
+  },
+  {
+    "text": "Dhanyavaad",
+    "intent": "thanks"
+  },
+  {
+    "text": "Shukriya",
+    "intent": "thanks"
+  },
+  {
+    "text": "Dhanyavadagalu",
+    "intent": "thanks"
+  },
+  {
+    "text": "Nandri",
+    "intent": "thanks"
+  },
+  {
+    "text": "Romba thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "Thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "Thank you ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "Bahut shukriya",
+    "intent": "thanks"
+  },
+  {
+    "text": "Chala thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "Meeku dhanyavadalu",
+    "intent": "thanks"
+  },
+  {
+    "text": "Nanni",
+    "intent": "thanks"
+  },
+  {
+    "text": "Thanks SAHAYAK",
+    "intent": "thanks"
+  },
+  {
+    "text": "I appreciate your help",
+    "intent": "thanks"
+  },
+  {
+    "text": "Thumba thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "Sukriya",
+    "intent": "thanks"
+  },
+  {
+    "text": "Thanks for helping me",
+    "intent": "thanks"
+  },
+  {
+    "text": "I have a complaint",
+    "intent": "complaint"
+  },
+  {
+    "text": "The service is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "I want to report a problem",
+    "intent": "complaint"
+  },
+  {
+    "text": "The government website is not opening",
+    "intent": "complaint"
+  },
+  {
+    "text": "The portal is not working properly",
+    "intent": "complaint"
+  },
+  {
+    "text": "My application submission failed",
+    "intent": "complaint"
+  },
+  {
+    "text": "Payment failed but money was deducted",
+    "intent": "complaint"
+  },
+  {
+    "text": "I am facing an issue with my certificate application",
+    "intent": "complaint"
+  },
+  {
+    "text": "Website keeps showing an error",
+    "intent": "complaint"
+  },
+  {
+    "text": "Portal open agtilla",
+    "intent": "complaint"
+  },
+  {
+    "text": "Nanna application submit agtilla",
+    "intent": "complaint"
+  },
+  {
+    "text": "Site kaam nahi kar raha",
+    "intent": "complaint"
+  },
+  {
+    "text": "Website nahi khul rahi hai",
+    "intent": "complaint"
+  },
+  {
+    "text": "Payment cut gaya but receipt nahi mili",
+    "intent": "complaint"
+  },
+  {
+    "text": "Server error aa raha hai",
+    "intent": "complaint"
+  },
+  {
+    "text": "The page is stuck",
+    "intent": "complaint"
+  },
+  {
+    "text": "OTP is not coming",
+    "intent": "complaint"
+  },
+  {
+    "text": "I cannot upload my documents",
+    "intent": "complaint"
+  },
+  {
+    "text": "App crash ho raha hai",
+    "intent": "complaint"
+  },
+  {
+    "text": "Seva portal is very slow",
+    "intent": "complaint"
+  },
+  {
+    "text": "I need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "How can I apply for an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate apply madbeku",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate ge apply hege madodu?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate beku",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Mujhe income certificate banana hai",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate kaise banega?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Can I apply for income certificate online?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "I want to get an income certificate in Karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Aarav Sharma needs an income certificate for scholarship",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Rahul Kumar wants to apply for income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Ananya Rao needs an income certificate in Bengaluru",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Sandeep Reddy wants an income certificate in Hyderabad",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Priya Lakshmi needs to renew her income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate application process in Tamil Nadu",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate yelli sigutte?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "How to obtain an income certificate in Kerala?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate ke liye apply karna hai",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Need income certificate for college admission",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Can I get my family income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "Income certificate application",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "I need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "How do I apply for caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Caste certificate apply madbeku",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Caste certificate ge en process?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Mujhe caste certificate chahiye",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Caste certificate kaise banaye?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Where can I get my caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "I want to apply for caste certificate in Karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "K S Ananya needs a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Mohammed Faizan wants to apply for a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Pooja Patil needs a caste certificate in Maharashtra",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Gurpreet Singh needs caste certificate in Punjab",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Caste certificate application procedure in Andhra Pradesh",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Caste certificate online apply hege?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "How to get a caste certificate for college admission?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Caste certificate banana hai",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Need to apply for a community certificate in Tamil Nadu",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Can I apply for caste certificate online?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "Caste certificate process in Telangana",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "My caste certificate is required for scholarship",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "I need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "How can I get a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Domicile certificate apply madbeku",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Residence certificate beku",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Mujhe domicile certificate banana hai",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Residence certificate kaise milega?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "I want to apply for a residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "What is the process for domicile certificate in Karnataka?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Rohan from Bengaluru needs a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Meera Nair from Kochi wants a residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Arjun Singh needs domicile certificate in Uttar Pradesh",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Domicile certificate for college admission",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "How to obtain domicile certificate in Maharashtra?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Domicile certificate online apply hege?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Need proof of residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Nivas praman patra kaise banega?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Where do I apply for a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "Residence certificate ke liye apply karna hai",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "How to get a domicile certificate in Rajasthan?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "What documents are required for income certificate?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Which documents do I need to apply?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Tell me the documents required for caste certificate",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "What papers should I carry to the government office?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Documents needed for domicile certificate in Karnataka",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Aadhaar card is required for this application?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "What documents does Rahul Kumar need?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Income certificate ge yava documents beku?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Certificate ke liye kaunse documents chahiye?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "En documents beku caste certificate ge?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Ration card and Aadhaar are enough?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Do I need address proof?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "PAN card required for this service?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Which proof should I submit?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Document list please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "What are the required papers for application?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Application ge documents yavuvu?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Kya kya document lagta hai?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Do I need a passport-size photo?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Can I use electricity bill as address proof?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Tell me the document checklist",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "Check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "Has my certificate been approved?",
+    "intent": "application_status"
+  },
+  {
+    "text": "Where is my application now?",
+    "intent": "application_status"
+  },
+  {
+    "text": "My application is still pending",
+    "intent": "application_status"
+  },
+  {
+    "text": "Can you check the status of my income certificate?",
+    "intent": "application_status"
+  },
+  {
+    "text": "My caste certificate application has not been processed",
+    "intent": "application_status"
+  },
+  {
+    "text": "Status of application submitted in Bengaluru",
+    "intent": "application_status"
+  },
+  {
+    "text": "Application status check madbeku",
+    "intent": "application_status"
+  },
+  {
+    "text": "Nanna application pending ide",
+    "intent": "application_status"
+  },
+  {
+    "text": "Application ka status batao",
+    "intent": "application_status"
+  },
+  {
+    "text": "Mera certificate abhi tak nahi aaya",
+    "intent": "application_status"
+  },
+  {
+    "text": "Application approve hua kya?",
+    "intent": "application_status"
+  },
+  {
+    "text": "My application is delayed",
+    "intent": "application_status"
+  },
+  {
+    "text": "How can I track my certificate application?",
+    "intent": "application_status"
+  },
+  {
+    "text": "Status check karna hai",
+    "intent": "application_status"
+  },
+  {
+    "text": "Certificate application update please",
+    "intent": "application_status"
+  },
+  {
+    "text": "I submitted my application last week, any update?",
+    "intent": "application_status"
+  },
+  {
+    "text": "Why is my application still under review?",
+    "intent": "application_status"
+  },
+  {
+    "text": "Can I track my government application online?",
+    "intent": "application_status"
+  },
+  {
+    "text": "Find government services near me",
+    "intent": "service_search"
+  },
+  {
+    "text": "What services are available in Karnataka?",
+    "intent": "service_search"
+  },
+  {
+    "text": "I need help finding a government scheme",
+    "intent": "service_search"
+  },
+  {
+    "text": "Show me available government services",
+    "intent": "service_search"
+  },
+  {
+    "text": "What government services can I access in Tamil Nadu?",
+    "intent": "service_search"
+  },
+  {
+    "text": "Find services available for people in Kerala",
+    "intent": "service_search"
+  },
+  {
+    "text": "Government services for residents of Bengaluru",
+    "intent": "service_search"
+  },
+  {
+    "text": "What schemes can I apply for?",
+    "intent": "service_search"
+  },
+  {
+    "text": "Any student schemes available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "Government scheme for women in Karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "Find a nearby Seva centre",
+    "intent": "service_search"
+  },
+  {
+    "text": "Where is the nearest Nadakacheri?",
+    "intent": "service_search"
+  },
+  {
+    "text": "What citizen services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "List available government schemes",
+    "intent": "service_search"
+  },
+  {
+    "text": "Mujhe government schemes ki information chahiye",
+    "intent": "service_search"
+  },
+  {
+    "text": "Kaun kaun si sarkari yojana available hai?",
+    "intent": "service_search"
+  },
+  {
+    "text": "Karnataka government services list",
+    "intent": "service_search"
+  },
+  {
+    "text": "Find welfare schemes for my family",
+    "intent": "service_search"
+  },
+  {
+    "text": "Are there any scholarships for students?",
+    "intent": "service_search"
+  },
+  {
+    "text": "How can I find government offices near me?",
+    "intent": "service_search"
+  },
+  {
+    "text": "Show me online public services",
+    "intent": "service_search"
+  }
+]

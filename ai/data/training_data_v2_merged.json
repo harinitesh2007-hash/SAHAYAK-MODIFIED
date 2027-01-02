@@ -1,0 +1,8090 @@
+[
+  {
+    "text": "hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey",
+    "intent": "greeting"
+  },
+  {
+    "text": "good morning",
+    "intent": "greeting"
+  },
+  {
+    "text": "good evening",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaskar",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaskara",
+    "intent": "greeting"
+  },
+  {
+    "text": "vanakkam",
+    "intent": "greeting"
+  },
+  {
+    "text": "adaab",
+    "intent": "greeting"
+  },
+  {
+    "text": "salaam",
+    "intent": "greeting"
+  },
+  {
+    "text": "sat sri akal",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste sahayak",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello bhai",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaskara, yen samachara",
+    "intent": "greeting"
+  },
+  {
+    "text": "vanakkam, epdi irukeenga",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey assistant",
+    "intent": "greeting"
+  },
+  {
+    "text": "kem cho",
+    "intent": "greeting"
+  },
+  {
+    "text": "pranam",
+    "intent": "greeting"
+  },
+  {
+    "text": "assalamu alaikum",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi there, can you hear me",
+    "intent": "greeting"
+  },
+  {
+    "text": "who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "what is your name?",
+    "intent": "introduce"
+  },
+  {
+    "text": "tell me about yourself",
+    "intent": "introduce"
+  },
+  {
+    "text": "what can you do?",
+    "intent": "introduce"
+  },
+  {
+    "text": "are you an ai assistant?",
+    "intent": "introduce"
+  },
+  {
+    "text": "what is sahayak?",
+    "intent": "introduce"
+  },
+  {
+    "text": "how can you help citizens?",
+    "intent": "introduce"
+  },
+  {
+    "text": "sahayak kya karta hai?",
+    "intent": "introduce"
+  },
+  {
+    "text": "nee yaaru?",
+    "intent": "introduce"
+  },
+  {
+    "text": "aap kaun ho?",
+    "intent": "introduce"
+  },
+  {
+    "text": "tum kya kar sakte ho?",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you help with government services?",
+    "intent": "introduce"
+  },
+  {
+    "text": "are you a chatbot?",
+    "intent": "introduce"
+  },
+  {
+    "text": "what services do you support?",
+    "intent": "introduce"
+  },
+  {
+    "text": "help me",
+    "intent": "help"
+  },
+  {
+    "text": "i need some help",
+    "intent": "help"
+  },
+  {
+    "text": "can you guide me?",
+    "intent": "help"
+  },
+  {
+    "text": "i don't understand this process",
+    "intent": "help"
+  },
+  {
+    "text": "please explain step by step",
+    "intent": "help"
+  },
+  {
+    "text": "what should i do next?",
+    "intent": "help"
+  },
+  {
+    "text": "guide me through this",
+    "intent": "help"
+  },
+  {
+    "text": "anna help maadi",
+    "intent": "help"
+  },
+  {
+    "text": "nanage help beku",
+    "intent": "help"
+  },
+  {
+    "text": "mujhe madad chahiye",
+    "intent": "help"
+  },
+  {
+    "text": "thoda guide kar do",
+    "intent": "help"
+  },
+  {
+    "text": "en madbeku?",
+    "intent": "help"
+  },
+  {
+    "text": "how do i start?",
+    "intent": "help"
+  },
+  {
+    "text": "please assist me",
+    "intent": "help"
+  },
+  {
+    "text": "can you explain this simply?",
+    "intent": "help"
+  },
+  {
+    "text": "yen madodu gothilla",
+    "intent": "help"
+  },
+  {
+    "text": "help cheyyamo",
+    "intent": "help"
+  },
+  {
+    "text": "konjam help pannunga",
+    "intent": "help"
+  },
+  {
+    "text": "mujhe samajh nahi aa raha",
+    "intent": "help"
+  },
+  {
+    "text": "thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks a lot",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you so much",
+    "intent": "thanks"
+  },
+  {
+    "text": "dhanyavad",
+    "intent": "thanks"
+  },
+  {
+    "text": "dhanyavaad",
+    "intent": "thanks"
+  },
+  {
+    "text": "shukriya",
+    "intent": "thanks"
+  },
+  {
+    "text": "dhanyavadagalu",
+    "intent": "thanks"
+  },
+  {
+    "text": "nandri",
+    "intent": "thanks"
+  },
+  {
+    "text": "romba thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "bahut shukriya",
+    "intent": "thanks"
+  },
+  {
+    "text": "chala thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "meeku dhanyavadalu",
+    "intent": "thanks"
+  },
+  {
+    "text": "nanni",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks sahayak",
+    "intent": "thanks"
+  },
+  {
+    "text": "i appreciate your help",
+    "intent": "thanks"
+  },
+  {
+    "text": "thumba thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "sukriya",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks for helping me",
+    "intent": "thanks"
+  },
+  {
+    "text": "i have a complaint",
+    "intent": "complaint"
+  },
+  {
+    "text": "the service is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to report a problem",
+    "intent": "complaint"
+  },
+  {
+    "text": "the government website is not opening",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working properly",
+    "intent": "complaint"
+  },
+  {
+    "text": "my application submission failed",
+    "intent": "complaint"
+  },
+  {
+    "text": "payment failed but money was deducted",
+    "intent": "complaint"
+  },
+  {
+    "text": "i am facing an issue with my certificate application",
+    "intent": "complaint"
+  },
+  {
+    "text": "website keeps showing an error",
+    "intent": "complaint"
+  },
+  {
+    "text": "portal open agtilla",
+    "intent": "complaint"
+  },
+  {
+    "text": "nanna application submit agtilla",
+    "intent": "complaint"
+  },
+  {
+    "text": "site kaam nahi kar raha",
+    "intent": "complaint"
+  },
+  {
+    "text": "website nahi khul rahi hai",
+    "intent": "complaint"
+  },
+  {
+    "text": "payment cut gaya but receipt nahi mili",
+    "intent": "complaint"
+  },
+  {
+    "text": "server error aa raha hai",
+    "intent": "complaint"
+  },
+  {
+    "text": "the page is stuck",
+    "intent": "complaint"
+  },
+  {
+    "text": "otp is not coming",
+    "intent": "complaint"
+  },
+  {
+    "text": "i cannot upload my documents",
+    "intent": "complaint"
+  },
+  {
+    "text": "app crash ho raha hai",
+    "intent": "complaint"
+  },
+  {
+    "text": "seva portal is very slow",
+    "intent": "complaint"
+  },
+  {
+    "text": "i need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "how can i apply for an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate apply madbeku",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate ge apply hege madodu?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate beku",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "mujhe income certificate banana hai",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate kaise banega?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can i apply for income certificate online?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to get an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "aarav sharma needs an income certificate for scholarship",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "rahul kumar wants to apply for income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "ananya rao needs an income certificate in bengaluru",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "sandeep reddy wants an income certificate in hyderabad",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "priya lakshmi needs to renew her income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate application process in tamil nadu",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate yelli sigutte?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "how to obtain an income certificate in kerala?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate ke liye apply karna hai",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "need income certificate for college admission",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can i get my family income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate application",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "how do i apply for caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate apply madbeku",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate ge en process?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "mujhe caste certificate chahiye",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate kaise banaye?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "where can i get my caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to apply for caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "k s ananya needs a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "mohammed faizan wants to apply for a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "pooja patil needs a caste certificate in maharashtra",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "gurpreet singh needs caste certificate in punjab",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate application procedure in andhra pradesh",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate online apply hege?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "how to get a caste certificate for college admission?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate banana hai",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "need to apply for a community certificate in tamil nadu",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can i apply for caste certificate online?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate process in telangana",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "my caste certificate is required for scholarship",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "how can i get a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile certificate apply madbeku",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "residence certificate beku",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "mujhe domicile certificate banana hai",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "residence certificate kaise milega?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to apply for a residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "what is the process for domicile certificate in karnataka?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "rohan from bengaluru needs a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "meera nair from kochi wants a residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "arjun singh needs domicile certificate in uttar pradesh",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile certificate for college admission",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "how to obtain domicile certificate in maharashtra?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile certificate online apply hege?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "need proof of residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "nivas praman patra kaise banega?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "where do i apply for a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "residence certificate ke liye apply karna hai",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "how to get a domicile certificate in rajasthan?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "what documents are required for income certificate?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "which documents do i need to apply?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "tell me the documents required for caste certificate",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what papers should i carry to the government office?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "documents needed for domicile certificate in karnataka",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "aadhaar card is required for this application?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what documents does rahul kumar need?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "income certificate ge yava documents beku?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "certificate ke liye kaunse documents chahiye?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "en documents beku caste certificate ge?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ration card and aadhaar are enough?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "do i need address proof?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "pan card required for this service?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "which proof should i submit?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "document list please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what are the required papers for application?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "application ge documents yavuvu?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "kya kya document lagta hai?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "do i need a passport-size photo?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can i use electricity bill as address proof?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "tell me the document checklist",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "has my certificate been approved?",
+    "intent": "application_status"
+  },
+  {
+    "text": "where is my application now?",
+    "intent": "application_status"
+  },
+  {
+    "text": "my application is still pending",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you check the status of my income certificate?",
+    "intent": "application_status"
+  },
+  {
+    "text": "my caste certificate application has not been processed",
+    "intent": "application_status"
+  },
+  {
+    "text": "status of application submitted in bengaluru",
+    "intent": "application_status"
+  },
+  {
+    "text": "application status check madbeku",
+    "intent": "application_status"
+  },
+  {
+    "text": "nanna application pending ide",
+    "intent": "application_status"
+  },
+  {
+    "text": "application ka status batao",
+    "intent": "application_status"
+  },
+  {
+    "text": "mera certificate abhi tak nahi aaya",
+    "intent": "application_status"
+  },
+  {
+    "text": "application approve hua kya?",
+    "intent": "application_status"
+  },
+  {
+    "text": "my application is delayed",
+    "intent": "application_status"
+  },
+  {
+    "text": "how can i track my certificate application?",
+    "intent": "application_status"
+  },
+  {
+    "text": "status check karna hai",
+    "intent": "application_status"
+  },
+  {
+    "text": "certificate application update please",
+    "intent": "application_status"
+  },
+  {
+    "text": "i submitted my application last week, any update?",
+    "intent": "application_status"
+  },
+  {
+    "text": "why is my application still under review?",
+    "intent": "application_status"
+  },
+  {
+    "text": "can i track my government application online?",
+    "intent": "application_status"
+  },
+  {
+    "text": "find government services near me",
+    "intent": "service_search"
+  },
+  {
+    "text": "what services are available in karnataka?",
+    "intent": "service_search"
+  },
+  {
+    "text": "i need help finding a government scheme",
+    "intent": "service_search"
+  },
+  {
+    "text": "show me available government services",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services can i access in tamil nadu?",
+    "intent": "service_search"
+  },
+  {
+    "text": "find services available for people in kerala",
+    "intent": "service_search"
+  },
+  {
+    "text": "government services for residents of bengaluru",
+    "intent": "service_search"
+  },
+  {
+    "text": "what schemes can i apply for?",
+    "intent": "service_search"
+  },
+  {
+    "text": "any student schemes available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "government scheme for women in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "find a nearby seva centre",
+    "intent": "service_search"
+  },
+  {
+    "text": "where is the nearest nadakacheri?",
+    "intent": "service_search"
+  },
+  {
+    "text": "what citizen services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "list available government schemes",
+    "intent": "service_search"
+  },
+  {
+    "text": "mujhe government schemes ki information chahiye",
+    "intent": "service_search"
+  },
+  {
+    "text": "kaun kaun si sarkari yojana available hai?",
+    "intent": "service_search"
+  },
+  {
+    "text": "karnataka government services list",
+    "intent": "service_search"
+  },
+  {
+    "text": "find welfare schemes for my family",
+    "intent": "service_search"
+  },
+  {
+    "text": "are there any scholarships for students?",
+    "intent": "service_search"
+  },
+  {
+    "text": "how can i find government offices near me?",
+    "intent": "service_search"
+  },
+  {
+    "text": "show me online public services",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi there",
+    "intent": "greeting"
+  },
+  {
+    "text": "good afternoon",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaskaram",
+    "intent": "greeting"
+  },
+  {
+    "text": "are you there",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi sahayak",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey bro",
+    "intent": "greeting"
+  },
+  {
+    "text": "hii",
+    "intent": "greeting"
+  },
+  {
+    "text": "yo",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hello anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hello anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hello!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hello please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hello!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hello please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hello!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hello anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hello anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hello!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hello!",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hello please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hello ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hello ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello please",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hello please",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hello ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hello anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hello please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hello ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hello ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hi there anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hi there anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hi there",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hi there!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hi there please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hi there!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hi there",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hi there please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hi there!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hi there",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hi there anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hi there",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hi there anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hi there!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hi there!",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hi there please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi there!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hi there ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hi there ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi there please",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hi there please",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hi there ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi there anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hi there anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hi there please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hi there ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hi there ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi there ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hi there",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hey anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hey anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hey",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hey!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hey please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hey!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hey",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hey please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hey!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hey",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hey anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hey",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hey anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hey!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hey!",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hey please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, hey ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hey ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey please",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, hey please",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, hey ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hey anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hey please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, hey ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hey ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, hey",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good morning anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good morning anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good morning",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good morning!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, good morning please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good morning!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good morning",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good morning please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good morning!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good morning",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good morning anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good morning",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good morning anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, good morning!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good morning!",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good morning please",
+    "intent": "greeting"
+  },
+  {
+    "text": "good morning!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good morning ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good morning ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "good morning please",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good morning please",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good morning ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "good morning anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, good morning anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good morning please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good morning ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, good morning ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "good morning ji",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, good morning",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good afternoon anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good afternoon anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good afternoon",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good afternoon!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, good afternoon please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good afternoon!",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good afternoon",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good afternoon please",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, good afternoon!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good afternoon",
+    "intent": "greeting"
+  },
+  {
+    "text": "hi, good afternoon anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good afternoon",
+    "intent": "greeting"
+  },
+  {
+    "text": "sahayak, good afternoon anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey, good afternoon!",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaste, good afternoon!",
+    "intent": "greeting"
+  },
+  {
+    "text": "who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "what is sahayak",
+    "intent": "introduce"
+  },
+  {
+    "text": "what can i call you",
+    "intent": "introduce"
+  },
+  {
+    "text": "are you a government assistant",
+    "intent": "introduce"
+  },
+  {
+    "text": "what do you do",
+    "intent": "introduce"
+  },
+  {
+    "text": "who am i chatting with",
+    "intent": "introduce"
+  },
+  {
+    "text": "introduce yourself",
+    "intent": "introduce"
+  },
+  {
+    "text": "what is your purpose",
+    "intent": "introduce"
+  },
+  {
+    "text": "are you an ai",
+    "intent": "introduce"
+  },
+  {
+    "text": "how do you work",
+    "intent": "introduce"
+  },
+  {
+    "text": "sahayak yaaru",
+    "intent": "introduce"
+  },
+  {
+    "text": "nivu yaaru",
+    "intent": "introduce"
+  },
+  {
+    "text": "aap kaun ho",
+    "intent": "introduce"
+  },
+  {
+    "text": "neenga yaar",
+    "intent": "introduce"
+  },
+  {
+    "text": "meeru evaru",
+    "intent": "introduce"
+  },
+  {
+    "text": "who is this assistant",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you explain: who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "could you help me with this: who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "ji, who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you online",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "could you help me with this: who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you step by step",
+    "intent": "introduce"
+  },
+  {
+    "text": "actually, who are you step by step",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you online",
+    "intent": "introduce"
+  },
+  {
+    "text": "please guide me: who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "please guide me: who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "ji, who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "excuse me, who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "actually, who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you online",
+    "intent": "introduce"
+  },
+  {
+    "text": "actually, who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "actually, who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you explain: who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "please guide me: who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "ji, who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you explain: who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you step by step",
+    "intent": "introduce"
+  },
+  {
+    "text": "ji, who are you step by step",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you explain: who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "please, who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "could you help me with this: who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "please guide me: who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "could you help me with this: who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "please, who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "please, who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you explain: who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "please guide me: who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "ji, who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "excuse me, who are you online",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you in karnataka",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "i have a question: who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "actually, who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "could you help me with this: who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you anna",
+    "intent": "introduce"
+  },
+  {
+    "text": "please guide me: who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "hi, who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "please, who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "please guide me: who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you now",
+    "intent": "introduce"
+  },
+  {
+    "text": "i want to know, who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you online",
+    "intent": "introduce"
+  },
+  {
+    "text": "actually, who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you ji",
+    "intent": "introduce"
+  },
+  {
+    "text": "who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you online",
+    "intent": "introduce"
+  },
+  {
+    "text": "please, who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "ji, who are you",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "hey, who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "anna, who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "ji, who are you on the portal",
+    "intent": "introduce"
+  },
+  {
+    "text": "bro, who are you?",
+    "intent": "introduce"
+  },
+  {
+    "text": "excuse me, who are you for me",
+    "intent": "introduce"
+  },
+  {
+    "text": "i'm looking for help with: who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you explain: who are you please",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you asap",
+    "intent": "introduce"
+  },
+  {
+    "text": "quick question: who are you step by step",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you explain: who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "excuse me, who are you please help",
+    "intent": "introduce"
+  },
+  {
+    "text": "please, who are you today",
+    "intent": "introduce"
+  },
+  {
+    "text": "can you tell me: who are you bro",
+    "intent": "introduce"
+  },
+  {
+    "text": "i need help",
+    "intent": "help"
+  },
+  {
+    "text": "can you help me",
+    "intent": "help"
+  },
+  {
+    "text": "help me please",
+    "intent": "help"
+  },
+  {
+    "text": "i am confused",
+    "intent": "help"
+  },
+  {
+    "text": "guide me",
+    "intent": "help"
+  },
+  {
+    "text": "i don't know what to do",
+    "intent": "help"
+  },
+  {
+    "text": "can you assist me",
+    "intent": "help"
+  },
+  {
+    "text": "please explain the process",
+    "intent": "help"
+  },
+  {
+    "text": "help madi",
+    "intent": "help"
+  },
+  {
+    "text": "help me anna",
+    "intent": "help"
+  },
+  {
+    "text": "mujhe help chahiye",
+    "intent": "help"
+  },
+  {
+    "text": "naaku help kavali",
+    "intent": "help"
+  },
+  {
+    "text": "enikku help venam",
+    "intent": "help"
+  },
+  {
+    "text": "how do i get started",
+    "intent": "help"
+  },
+  {
+    "text": "can you guide me step by step",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "can you explain: i need help?",
+    "intent": "help"
+  },
+  {
+    "text": "please, i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "please, i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help?",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "ji, i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "i have a question: i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "ji, i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "can you explain: i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "excuse me, i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "i have a question: i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "ji, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help",
+    "intent": "help"
+  },
+  {
+    "text": "i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "can you tell me: i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "can you tell me: i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help in karnataka",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help please help",
+    "intent": "help"
+  },
+  {
+    "text": "can you tell me: i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help",
+    "intent": "help"
+  },
+  {
+    "text": "please, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "excuse me, i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "can you explain: i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "excuse me, i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help please help",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help in karnataka",
+    "intent": "help"
+  },
+  {
+    "text": "ji, i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help please help",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "ji, i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "can you explain: i need help",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "can you explain: i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "please, i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "i have a question: i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "i have a question: i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "quick question: i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "can you explain: i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "can you tell me: i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "excuse me, i need help in karnataka",
+    "intent": "help"
+  },
+  {
+    "text": "please, i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help on the portal",
+    "intent": "help"
+  },
+  {
+    "text": "i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "please guide me: i need help bro",
+    "intent": "help"
+  },
+  {
+    "text": "i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "can you tell me: i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help today",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help",
+    "intent": "help"
+  },
+  {
+    "text": "can you tell me: i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "i have a question: i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "i have a question: i need help?",
+    "intent": "help"
+  },
+  {
+    "text": "i have a question: i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help",
+    "intent": "help"
+  },
+  {
+    "text": "please, i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "could you help me with this: i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help for me",
+    "intent": "help"
+  },
+  {
+    "text": "i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help please",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "i need help step by step",
+    "intent": "help"
+  },
+  {
+    "text": "i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help",
+    "intent": "help"
+  },
+  {
+    "text": "i'm looking for help with: i need help?",
+    "intent": "help"
+  },
+  {
+    "text": "anna, i need help asap",
+    "intent": "help"
+  },
+  {
+    "text": "hey, i need help?",
+    "intent": "help"
+  },
+  {
+    "text": "bro, i need help anna",
+    "intent": "help"
+  },
+  {
+    "text": "actually, i need help ji",
+    "intent": "help"
+  },
+  {
+    "text": "excuse me, i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "i want to know, i need help in karnataka",
+    "intent": "help"
+  },
+  {
+    "text": "hi, i need help online",
+    "intent": "help"
+  },
+  {
+    "text": "ji, i need help in karnataka",
+    "intent": "help"
+  },
+  {
+    "text": "can you tell me: i need help now",
+    "intent": "help"
+  },
+  {
+    "text": "thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "many thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "i appreciate it",
+    "intent": "thanks"
+  },
+  {
+    "text": "that helped me",
+    "intent": "thanks"
+  },
+  {
+    "text": "great thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "bahut dhanyavaad",
+    "intent": "thanks"
+  },
+  {
+    "text": "valare nanni",
+    "intent": "thanks"
+  },
+  {
+    "text": "super, thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "okay thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you!",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you please",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you!",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you please",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you so much please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you so much anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you so much",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you so much ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you so much!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you so much ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you so much",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you so much anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you so much ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you so much!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you so much",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you so much please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you so much!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you so much please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you so much anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you so much anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you so much!",
+    "intent": "thanks"
+  },
+  {
+    "text": "thank you so much anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you so much please",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you so much",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you so much please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you so much",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thank you so much ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you so much!",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you so much please",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thank you so much!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thank you so much anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thank you so much ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thank you so much ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks a lot please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks a lot anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks a lot",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks a lot ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks a lot!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks a lot ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks a lot",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks a lot anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks a lot ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks a lot!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks a lot",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks a lot please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks a lot!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks a lot please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks a lot anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks a lot anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks a lot!",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks a lot anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks a lot please",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks a lot",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks a lot please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks a lot",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, thanks a lot ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks a lot!",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks a lot please",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, thanks a lot!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, thanks a lot anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, thanks a lot ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, thanks a lot ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, many thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, many thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, many thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "many thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "many thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, many thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, many thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, many thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "namaste, many thanks ji",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, many thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, many thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "many thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hello, many thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, many thanks please",
+    "intent": "thanks"
+  },
+  {
+    "text": "hey, many thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "sahayak, many thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "hi, many thanks!",
+    "intent": "thanks"
+  },
+  {
+    "text": "many thanks anna",
+    "intent": "thanks"
+  },
+  {
+    "text": "the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "website is down",
+    "intent": "complaint"
+  },
+  {
+    "text": "the service is very slow",
+    "intent": "complaint"
+  },
+  {
+    "text": "my application is stuck",
+    "intent": "complaint"
+  },
+  {
+    "text": "i am facing an issue",
+    "intent": "complaint"
+  },
+  {
+    "text": "the website keeps crashing",
+    "intent": "complaint"
+  },
+  {
+    "text": "payment failed",
+    "intent": "complaint"
+  },
+  {
+    "text": "server error is showing",
+    "intent": "complaint"
+  },
+  {
+    "text": "site work nahi kar raha",
+    "intent": "complaint"
+  },
+  {
+    "text": "website sari illa",
+    "intent": "complaint"
+  },
+  {
+    "text": "application submit agalla",
+    "intent": "complaint"
+  },
+  {
+    "text": "page keeps loading",
+    "intent": "complaint"
+  },
+  {
+    "text": "this service is frustrating",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "anna, the portal is not working in karnataka",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working bro",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working in karnataka",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "hi, the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "bro, the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "hey, the portal is not working in karnataka",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working now",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you explain: the portal is not working now",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working anna",
+    "intent": "complaint"
+  },
+  {
+    "text": "anna, the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working in karnataka",
+    "intent": "complaint"
+  },
+  {
+    "text": "actually, the portal is not working now",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working bro",
+    "intent": "complaint"
+  },
+  {
+    "text": "please, the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working in karnataka",
+    "intent": "complaint"
+  },
+  {
+    "text": "please, the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you tell me: the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working anna",
+    "intent": "complaint"
+  },
+  {
+    "text": "actually, the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working bro",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you explain: the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you tell me: the portal is not working anna",
+    "intent": "complaint"
+  },
+  {
+    "text": "please, the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you tell me: the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "bro, the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working bro",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working in karnataka",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working bro",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working now",
+    "intent": "complaint"
+  },
+  {
+    "text": "please, the portal is not working now",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "hey, the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working now",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you tell me: the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "hi, the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you tell me: the portal is not working bro",
+    "intent": "complaint"
+  },
+  {
+    "text": "actually, the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "bro, the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "bro, the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "anna, the portal is not working anna",
+    "intent": "complaint"
+  },
+  {
+    "text": "hey, the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "actually, the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "actually, the portal is not working anna",
+    "intent": "complaint"
+  },
+  {
+    "text": "please, the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you explain: the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "bro, the portal is not working anna",
+    "intent": "complaint"
+  },
+  {
+    "text": "hey, the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working anna",
+    "intent": "complaint"
+  },
+  {
+    "text": "actually, the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "hey, the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "hi, the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "excuse me, the portal is not working now",
+    "intent": "complaint"
+  },
+  {
+    "text": "hi, the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "hey, the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "hi, the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "hey, the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "anna, the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "please, the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working for me",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working bro",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you tell me: the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "actually, the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "bro, the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you explain: the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "hi, the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "i'm looking for help with: the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working step by step",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working today",
+    "intent": "complaint"
+  },
+  {
+    "text": "can you explain: the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "the portal is not working please help",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working in karnataka",
+    "intent": "complaint"
+  },
+  {
+    "text": "hi, the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "i have a question: the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "please, the portal is not working on the portal",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working asap",
+    "intent": "complaint"
+  },
+  {
+    "text": "quick question: the portal is not working online",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "ji, the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "i want to know, the portal is not working please",
+    "intent": "complaint"
+  },
+  {
+    "text": "could you help me with this: the portal is not working",
+    "intent": "complaint"
+  },
+  {
+    "text": "please guide me: the portal is not working ji",
+    "intent": "complaint"
+  },
+  {
+    "text": "bro, the portal is not working?",
+    "intent": "complaint"
+  },
+  {
+    "text": "how do i apply for income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate banana hai",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to get an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate process please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "where can i get income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "need to renew income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can i apply for income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate seva",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please help me get an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "my family income certificate is needed",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate for scholarship",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate for college",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "how to obtain income proof certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hi, i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate today",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to know, i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to know, i need an income certificate today",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate today",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i have a question: i need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hi, i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you tell me: i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "excuse me, i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you tell me: i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i have a question: i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to know, i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate today",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you tell me: i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "excuse me, i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "ji, i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hi, i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "ji, i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "bro, i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "bro, i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to know, i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you tell me: i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate today",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i have a question: i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "bro, i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate step by step",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i have a question: i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate today",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "excuse me, i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you tell me: i need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to know, i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "excuse me, i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hi, i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "ji, i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "bro, i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i have a question: i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please, i need an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "quick question: i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate asap",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate ji",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i have a question: i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i want to know, i need an income certificate bro",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "ji, i need an income certificate today",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you explain: i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "excuse me, i need an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate anna",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "bro, i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "please guide me: i need an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "bro, i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need an income certificate?",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "could you help me with this: i need an income certificate now",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hi, i need an income certificate in karnataka",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "anna, i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i have a question: i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "can you tell me: i need an income certificate please help",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need an income certificate please",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "actually, i need an income certificate on the portal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "excuse me, i need an income certificate for me",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "hey, i need an income certificate online",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "how to apply for caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want my caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate process",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "where do i apply for caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can i get caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "need caste certificate for college",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate seva",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please help with caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "my caste certificate is required",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "how to obtain community certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate application",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to request a community certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to know, i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you tell me: i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please guide me: i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you tell me: i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to know, i need a caste certificate today",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate now",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate please help",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate for me",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hey, i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate please help",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate today",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please guide me: i need a caste certificate today",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "bro, i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate please help",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate today",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ji, i need a caste certificate for me",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please guide me: i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hey, i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you tell me: i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hey, i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate now",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to know, i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate now",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate today",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ji, i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you tell me: i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to know, i need a caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to know, i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate now",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hey, i need a caste certificate today",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ji, i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ji, i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate for me",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ji, i need a caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate today",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please guide me: i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you tell me: i need a caste certificate please help",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i want to know, i need a caste certificate please help",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate for me",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate for me",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please guide me: i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate please help",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate now",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please guide me: i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate please help",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ji, i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hey, i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ji, i need a caste certificate now",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate please",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "excuse me, i need a caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "please, i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate step by step",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "bro, i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "anna, i need a caste certificate ji",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate for me",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "bro, i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i need a caste certificate in karnataka",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "hi, i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate?",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate bro",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate now",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you tell me: i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i have a question: i need a caste certificate asap",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "can you explain: i need a caste certificate anna",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "actually, i need a caste certificate for me",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "quick question: i need a caste certificate on the portal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "how to apply for domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "residence certificate apply madbeku",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile certificate banana hai",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a residence proof certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile certificate process",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "where can i get domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can i apply online for residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "need local resident certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile certificate seva",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please help me get residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "my domicile certificate is required",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "how to obtain a residential certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile application",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to prove that i am a resident of this state",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate online",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you explain: i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ji, i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate for me",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate for me",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "actually, i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hey, i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hey, i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate now",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "excuse me, i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate online",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please, i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you explain: i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please, i need a domicile certificate for me",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please, i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate online",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hey, i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate online",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a domicile certificate online",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hey, i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you explain: i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate for me",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please, i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ji, i need a domicile certificate for me",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please, i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "actually, i need a domicile certificate now",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hey, i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "actually, i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate online",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "actually, i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "actually, i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate now",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "anna, i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "excuse me, i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ji, i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please, i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hey, i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "quick question: i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ji, i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "excuse me, i need a domicile certificate now",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a domicile certificate for me",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ji, i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hey, i need a domicile certificate online",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate ji",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ji, i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "could you help me with this: i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "actually, i need a domicile certificate step by step",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "excuse me, i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "actually, i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate now",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you tell me: i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate please",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "hi, i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i'm looking for help with: i need a domicile certificate in karnataka",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a domicile certificate today",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "bro, i need a domicile certificate asap",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "please guide me: i need a domicile certificate please help",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate now",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a domicile certificate on the portal",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "can you explain: i need a domicile certificate?",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ji, i need a domicile certificate anna",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i need a domicile certificate bro",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i want to know, i need a domicile certificate for me",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "i have a question: i need a domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "which documents do i need",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "tell me the required documents",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "documents list please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what papers should i submit",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "document checklist",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what proof is needed for this application",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "do i need aadhaar",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "which certificates should i upload",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "documents yenu beku",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "kaunse documents chahiye",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "en documents venum",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what are the supporting documents",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please list the paperwork",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what should i keep ready before applying",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please, what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i want to know, what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hey, what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please, what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "excuse me, what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ji, what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hey, what documents are required in karnataka",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "anna, what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "could you help me with this: what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ji, what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hey, what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "excuse me, what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "excuse me, what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required anna",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "actually, what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please, what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "actually, what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i have a question: what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ji, what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required anna",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required anna",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "anna, what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hey, what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ji, what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i have a question: what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i have a question: what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "actually, what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i want to know, what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required anna",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ji, what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "could you help me with this: what documents are required anna",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "could you help me with this: what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required in karnataka",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i want to know, what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "excuse me, what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hey, what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "excuse me, what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hey, what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required in karnataka",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required anna",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "anna, what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required in karnataka",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ji, what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hi, what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please guide me: what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "could you help me with this: what documents are required online",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "actually, what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "actually, what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i have a question: what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ji, what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please, what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "hey, what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "anna, what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "excuse me, what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i want to know, what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "could you help me with this: what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "could you help me with this: what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "anna, what documents are required on the portal",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required today",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "could you help me with this: what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "anna, what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "please, what documents are required now",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "bro, what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you tell me: what documents are required for me",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i have a question: what documents are required please help",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i want to know, what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "excuse me, what documents are required in karnataka",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "actually, what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required bro",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i want to know, what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i have a question: what documents are required ji",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "can you explain: what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i'm looking for help with: what documents are required please",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "actually, what documents are required step by step",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "quick question: what documents are required?",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "i have a question: what documents are required asap",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what is my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "my application is pending",
+    "intent": "application_status"
+  },
+  {
+    "text": "track my application",
+    "intent": "application_status"
+  },
+  {
+    "text": "has my application been approved",
+    "intent": "application_status"
+  },
+  {
+    "text": "application status check madi",
+    "intent": "application_status"
+  },
+  {
+    "text": "mera application status batao",
+    "intent": "application_status"
+  },
+  {
+    "text": "status of my certificate",
+    "intent": "application_status"
+  },
+  {
+    "text": "where is my application now",
+    "intent": "application_status"
+  },
+  {
+    "text": "my request status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "can i track my submitted form",
+    "intent": "application_status"
+  },
+  {
+    "text": "application update",
+    "intent": "application_status"
+  },
+  {
+    "text": "i submitted the form last week",
+    "intent": "application_status"
+  },
+  {
+    "text": "how long will approval take",
+    "intent": "application_status"
+  },
+  {
+    "text": "has the certificate been issued",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status bro",
+    "intent": "application_status"
+  },
+  {
+    "text": "i'm looking for help with: check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "excuse me, check my application status now",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status bro",
+    "intent": "application_status"
+  },
+  {
+    "text": "excuse me, check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "bro, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "excuse me, check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "i'm looking for help with: check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "anna, check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status now",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "bro, check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "bro, check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "hey, check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "hey, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "hey, check my application status bro",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status bro",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "i'm looking for help with: check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status bro",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status now",
+    "intent": "application_status"
+  },
+  {
+    "text": "hey, check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "excuse me, check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status online",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "bro, check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "anna, check my application status bro",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "i'm looking for help with: check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "anna, check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "bro, check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "i'm looking for help with: check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status online",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status now",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status online",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "excuse me, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "i'm looking for help with: check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "hi, check my application status online",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status online",
+    "intent": "application_status"
+  },
+  {
+    "text": "actually, check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "hey, check my application status online",
+    "intent": "application_status"
+  },
+  {
+    "text": "hey, check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "bro, check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you tell me: check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "can you explain: check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status on the portal",
+    "intent": "application_status"
+  },
+  {
+    "text": "anna, check my application status today",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status step by step",
+    "intent": "application_status"
+  },
+  {
+    "text": "please guide me: check my application status now",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "excuse me, check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "ji, check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "anna, check my application status in karnataka",
+    "intent": "application_status"
+  },
+  {
+    "text": "hey, check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "i'm looking for help with: check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status?",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status asap",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status please help",
+    "intent": "application_status"
+  },
+  {
+    "text": "i want to know, check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "check my application status for me",
+    "intent": "application_status"
+  },
+  {
+    "text": "quick question: check my application status now",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status",
+    "intent": "application_status"
+  },
+  {
+    "text": "please, check my application status anna",
+    "intent": "application_status"
+  },
+  {
+    "text": "could you help me with this: check my application status online",
+    "intent": "application_status"
+  },
+  {
+    "text": "i have a question: check my application status ji",
+    "intent": "application_status"
+  },
+  {
+    "text": "what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "find a government service",
+    "intent": "service_search"
+  },
+  {
+    "text": "show me available services",
+    "intent": "service_search"
+  },
+  {
+    "text": "which services can i apply for",
+    "intent": "service_search"
+  },
+  {
+    "text": "government schemes and services",
+    "intent": "service_search"
+  },
+  {
+    "text": "find services for citizens",
+    "intent": "service_search"
+  },
+  {
+    "text": "what can i do on this portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "list the online services",
+    "intent": "service_search"
+  },
+  {
+    "text": "services near my taluk",
+    "intent": "service_search"
+  },
+  {
+    "text": "sevaigal enna irukku",
+    "intent": "service_search"
+  },
+  {
+    "text": "kaun kaun si services available hain",
+    "intent": "service_search"
+  },
+  {
+    "text": "government service search",
+    "intent": "service_search"
+  },
+  {
+    "text": "help me find the correct service",
+    "intent": "service_search"
+  },
+  {
+    "text": "what certificates can i request",
+    "intent": "service_search"
+  },
+  {
+    "text": "where can i access citizen services",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "could you help me with this: what government services are available ji",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available anna",
+    "intent": "service_search"
+  },
+  {
+    "text": "please, what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available bro",
+    "intent": "service_search"
+  },
+  {
+    "text": "excuse me, what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "please, what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available step by step",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you tell me: what government services are available anna",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "i want to know, what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available bro",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "hey, what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "hey, what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "anna, what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available bro",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you explain: what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you explain: what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you tell me: what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "could you help me with this: what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available ji",
+    "intent": "service_search"
+  },
+  {
+    "text": "excuse me, what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "excuse me, what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available step by step",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "i want to know, what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "anna, what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available ji",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available anna",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you tell me: what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "anna, what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "could you help me with this: what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you tell me: what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "hey, what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "i want to know, what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "i want to know, what government services are available bro",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you explain: what government services are available step by step",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "please, what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available anna",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "please, what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "hey, what government services are available step by step",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "hey, what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "excuse me, what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "please, what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you tell me: what government services are available bro",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "please, what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available ji",
+    "intent": "service_search"
+  },
+  {
+    "text": "anna, what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "could you help me with this: what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "i want to know, what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "anna, what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available bro",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available ji",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you explain: what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "excuse me, what government services are available anna",
+    "intent": "service_search"
+  },
+  {
+    "text": "anna, what government services are available step by step",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "anna, what government services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "can you tell me: what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "could you help me with this: what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available anna",
+    "intent": "service_search"
+  },
+  {
+    "text": "excuse me, what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available step by step",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "quick question: what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available ji",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available?",
+    "intent": "service_search"
+  },
+  {
+    "text": "could you help me with this: what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available step by step",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "i'm looking for help with: what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "actually, what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "excuse me, what government services are available please help",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available for me",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available online",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available today",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available on the portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "hi, what government services are available in karnataka",
+    "intent": "service_search"
+  },
+  {
+    "text": "bro, what government services are available asap",
+    "intent": "service_search"
+  },
+  {
+    "text": "i have a question: what government services are available bro",
+    "intent": "service_search"
+  },
+  {
+    "text": "ji, what government services are available now",
+    "intent": "service_search"
+  },
+  {
+    "text": "please guide me: what government services are available please",
+    "intent": "service_search"
+  },
+  {
+    "text": "hello sahayak",
+    "intent": "greeting"
+  },
+  {
+    "text": "hey sahayak",
+    "intent": "greeting"
+  },
+  {
+    "text": "hello, are you there",
+    "intent": "greeting"
+  },
+  {
+    "text": "anyone there",
+    "intent": "greeting"
+  },
+  {
+    "text": "can we talk",
+    "intent": "greeting"
+  },
+  {
+    "text": "ನಮಸ್ಕಾರ",
+    "intent": "greeting"
+  },
+  {
+    "text": "ನಮಸ್ಕಾರ ಸಹಾಯಕ",
+    "intent": "greeting"
+  },
+  {
+    "text": "ಹಾಯ್",
+    "intent": "greeting"
+  },
+  {
+    "text": "ನೀವು ಇದ್ದೀರಾ",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaskara anna",
+    "intent": "greeting"
+  },
+  {
+    "text": "namaskara, help maadi",
+    "intent": "greeting"
+  },
+  {
+    "text": "नमस्ते",
+    "intent": "greeting"
+  },
+  {
+    "text": "नमस्कार सहायक",
+    "intent": "greeting"
+  },
+  {
+    "text": "हाय",
+    "intent": "greeting"
+  },
+  {
+    "text": "आप हो क्या",
+    "intent": "greeting"
+  },
+  {
+    "text": "வணக்கம்",
+    "intent": "greeting"
+  },
+  {
+    "text": "வணக்கம் உதவியாளர்",
+    "intent": "greeting"
+  },
+  {
+    "text": "హలో",
+    "intent": "greeting"
+  },
+  {
+    "text": "నమస్కారం",
+    "intent": "greeting"
+  },
+  {
+    "text": "ഹലോ",
+    "intent": "greeting"
+  },
+  {
+    "text": "നമസ്കാരം",
+    "intent": "greeting"
+  },
+  {
+    "text": "are you a chatbot",
+    "intent": "introduce"
+  },
+  {
+    "text": "are you an ai assistant",
+    "intent": "introduce"
+  },
+  {
+    "text": "who made you",
+    "intent": "introduce"
+  },
+  {
+    "text": "what services do you handle",
+    "intent": "introduce"
+  },
+  {
+    "text": "ನೀನು ಯಾರು",
+    "intent": "introduce"
+  },
+  {
+    "text": "ನಿಮ್ಮ ಬಗ್ಗೆ ಹೇಳಿ",
+    "intent": "introduce"
+  },
+  {
+    "text": "ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ",
+    "intent": "introduce"
+  },
+  {
+    "text": "sahayak andre enu",
+    "intent": "introduce"
+  },
+  {
+    "text": "आप कौन हो",
+    "intent": "introduce"
+  },
+  {
+    "text": "अपने बारे में बताओ",
+    "intent": "introduce"
+  },
+  {
+    "text": "तुम क्या करते हो",
+    "intent": "introduce"
+  },
+  {
+    "text": "சஹாயக் என்றால் என்ன",
+    "intent": "introduce"
+  },
+  {
+    "text": "நீங்கள் யார்",
+    "intent": "introduce"
+  },
+  {
+    "text": "మీరు ఎవరు",
+    "intent": "introduce"
+  },
+  {
+    "text": "మీ గురించి చెప్పండి",
+    "intent": "introduce"
+  },
+  {
+    "text": "നിങ്ങൾ ആരാണ്",
+    "intent": "introduce"
+  },
+  {
+    "text": "നിങ്ങളെക്കുറിച്ച് പറയൂ",
+    "intent": "introduce"
+  },
+  {
+    "text": "i need some assistance",
+    "intent": "help"
+  },
+  {
+    "text": "guide me through the process",
+    "intent": "help"
+  },
+  {
+    "text": "i am confused what to do",
+    "intent": "help"
+  },
+  {
+    "text": "can you guide me",
+    "intent": "help"
+  },
+  {
+    "text": "please explain how to use this",
+    "intent": "help"
+  },
+  {
+    "text": "i dont know where to start",
+    "intent": "help"
+  },
+  {
+    "text": "need help with government services",
+    "intent": "help"
+  },
+  {
+    "text": "can you assist me with an application",
+    "intent": "help"
+  },
+  {
+    "text": "what should i do next",
+    "intent": "help"
+  },
+  {
+    "text": "help maadi",
+    "intent": "help"
+  },
+  {
+    "text": "ನನಗೆ ಸಹಾಯ ಬೇಕು",
+    "intent": "help"
+  },
+  {
+    "text": "application madoke help maadi",
+    "intent": "help"
+  },
+  {
+    "text": "मुझे मदद चाहिए",
+    "intent": "help"
+  },
+  {
+    "text": "मेरी सहायता करो",
+    "intent": "help"
+  },
+  {
+    "text": "मुझे समझ नहीं आ रहा क्या करना है",
+    "intent": "help"
+  },
+  {
+    "text": "எனக்கு உதவி வேண்டும்",
+    "intent": "help"
+  },
+  {
+    "text": "எப்படி செய்வது என்று சொல்லுங்கள்",
+    "intent": "help"
+  },
+  {
+    "text": "నాకు సహాయం కావాలి",
+    "intent": "help"
+  },
+  {
+    "text": "എനിക്ക് സഹായം വേണം",
+    "intent": "help"
+  },
+  {
+    "text": "that helped",
+    "intent": "thanks"
+  },
+  {
+    "text": "great, thanks",
+    "intent": "thanks"
+  },
+  {
+    "text": "appreciate your help",
+    "intent": "thanks"
+  },
+  {
+    "text": "thanks for explaining",
+    "intent": "thanks"
+  },
+  {
+    "text": "you were helpful",
+    "intent": "thanks"
+  },
+  {
+    "text": "okay thank you",
+    "intent": "thanks"
+  },
+  {
+    "text": "ಧನ್ಯವಾದ",
+    "intent": "thanks"
+  },
+  {
+    "text": "ಧನ್ಯವಾದಗಳು ಸಹಾಯಕ್ಕೆ",
+    "intent": "thanks"
+  },
+  {
+    "text": "ತುಂಬಾ ಉಪಕಾರ",
+    "intent": "thanks"
+  },
+  {
+    "text": "धन्यवाद",
+    "intent": "thanks"
+  },
+  {
+    "text": "बहुत शुक्रिया",
+    "intent": "thanks"
+  },
+  {
+    "text": "आपकी मदद के लिए धन्यवाद",
+    "intent": "thanks"
+  },
+  {
+    "text": "நன்றி",
+    "intent": "thanks"
+  },
+  {
+    "text": "மிக்க நன்றி",
+    "intent": "thanks"
+  },
+  {
+    "text": "ధన్యవాదాలు",
+    "intent": "thanks"
+  },
+  {
+    "text": "చాలా ధన్యవాదాలు",
+    "intent": "thanks"
+  },
+  {
+    "text": "നന്ദി",
+    "intent": "thanks"
+  },
+  {
+    "text": "വളരെ നന്ദി",
+    "intent": "thanks"
+  },
+  {
+    "text": "no one is responding to my request",
+    "intent": "complaint"
+  },
+  {
+    "text": "i paid but the payment failed",
+    "intent": "complaint"
+  },
+  {
+    "text": "my certificate has incorrect details",
+    "intent": "complaint"
+  },
+  {
+    "text": "complaint register madbeku",
+    "intent": "complaint"
+  },
+  {
+    "text": "ನನ್ನ ಅರ್ಜಿ ಸಮಸ್ಯೆಯಾಗಿದೆ",
+    "intent": "complaint"
+  },
+  {
+    "text": "portal work agtilla",
+    "intent": "complaint"
+  },
+  {
+    "text": "ನಾನು ದೂರು ನೀಡಬೇಕು",
+    "intent": "complaint"
+  },
+  {
+    "text": "मुझे शिकायत दर्ज करनी है",
+    "intent": "complaint"
+  },
+  {
+    "text": "पोर्टल काम नहीं कर रहा",
+    "intent": "complaint"
+  },
+  {
+    "text": "मेरी समस्या का समाधान नहीं हुआ",
+    "intent": "complaint"
+  },
+  {
+    "text": "எனக்கு புகார் பதிவு செய்ய வேண்டும்",
+    "intent": "complaint"
+  },
+  {
+    "text": "வலைத்தளம் வேலை செய்யவில்லை",
+    "intent": "complaint"
+  },
+  {
+    "text": "నాకు ఫిర్యాదు చేయాలి",
+    "intent": "complaint"
+  },
+  {
+    "text": "పోర్టల్ పనిచేయడం లేదు",
+    "intent": "complaint"
+  },
+  {
+    "text": "എനിക്ക് പരാതി നൽകണം",
+    "intent": "complaint"
+  },
+  {
+    "text": "പോർട്ടൽ പ്രവർത്തിക്കുന്നില്ല",
+    "intent": "complaint"
+  },
+  {
+    "text": "apply for income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "how do i get an income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate online application",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate renewal",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "i need an income certificate for college",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "where can i download income certificate",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income cert beku",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate madbeku",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income certificate heg apply madodu",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "income cert ge yenu documents beku",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "ನನಗೆ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಬೇಕು",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಅರ್ಜಿ ಹೇಗೆ",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "आय प्रमाण पत्र बनवाना है",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "आय प्रमाणपत्र चाहिए",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "வருமான சான்றிதழ் வேண்டும்",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "வருமான சான்றிதழுக்கு விண்ணப்பிப்பது எப்படி",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "నాకు ఆదాయ ధృవీకరణ పత్రం కావాలి",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "വരുമാന സർട്ടിഫിക്കറ്റ് വേണം",
+    "intent": "income_certificate"
+  },
+  {
+    "text": "apply for caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate online",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "how to get caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate renewal",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate for admission",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "download caste certificate",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste cert beku",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "caste certificate madbeku",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "jati certificate heg madodu",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಬೇಕು",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಅರ್ಜಿ ಹಾಕುವುದು ಹೇಗೆ",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "जाति प्रमाणपत्र बनवाना है",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "जाति प्रमाण पत्र के लिए आवेदन कैसे करें",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "मुझे caste certificate चाहिए",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "சாதி சான்றிதழ் வேண்டும்",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "కుల ధృవీకరణ పత్రం కావాలి",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "ജാതി സർട്ടിഫിക്കറ്റ് വേണം",
+    "intent": "caste_certificate"
+  },
+  {
+    "text": "apply for domicile certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "residence certificate application",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "how can i get a residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile certificate for college",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "download residence certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "residence proof certificate",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "domicile cert beku",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "residence certificate madbeku",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ನಿವಾಸ ಪ್ರಮಾಣಪತ್ರ ಬೇಕು",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "ನಿವಾಸ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಹೇಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಲಿ",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "मूल निवास प्रमाणपत्र चाहिए",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "निवास प्रमाण पत्र कैसे बनवाएं",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "குடியிருப்பு சான்றிதழ் வேண்டும்",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "నివాస ధృవీకరణ పత్రం కావాలి",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "വാസസ്ഥല സർട്ടിഫിക്കറ്റ് വേണം",
+    "intent": "domicile_certificate"
+  },
+  {
+    "text": "what documents are needed for income certificate",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "list the documents required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "which proofs should i submit",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what paperwork is required",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "documents needed for caste certificate",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "do i need aadhaar and ration card",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "what are the required attachments",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "income cert ge documents yenu",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ಯಾವ ದಾಖಲೆಗಳನ್ನು ಸಲ್ಲಿಸಬೇಕು",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಯಾವ ದಾಖಲೆ ಬೇಕು",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ದಾಖಲೆಗಳ ಪಟ್ಟಿ ಕೊಡಿ",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "कौन कौन से दस्तावेज चाहिए",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "आवश्यक कागजात बताइए",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "என்ன ஆவணங்கள் தேவை",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "ఏ పత్రాలు అవసరం",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "എന്തൊക്കെ രേഖകൾ വേണം",
+    "intent": "document_requirements"
+  },
+  {
+    "text": "track my certificate application",
+    "intent": "application_status"
+  },
+  {
+    "text": "my application status please",
+    "intent": "application_status"
+  },
+  {
+    "text": "application pending for many days",
+    "intent": "application_status"
+  },
+  {
+    "text": "status of my seva application",
+    "intent": "application_status"
+  },
+  {
+    "text": "track acknowledgement number",
+    "intent": "application_status"
+  },
+  {
+    "text": "application number se status check karna hai",
+    "intent": "application_status"
+  },
+  {
+    "text": "status check madbeku",
+    "intent": "application_status"
+  },
+  {
+    "text": "ನನ್ನ ಅರ್ಜಿಯ ಸ್ಥಿತಿ ತಿಳಿಸಿ",
+    "intent": "application_status"
+  },
+  {
+    "text": "ನನ್ನ ಅರ್ಜಿ ಇನ್ನೂ pending ಇದೆ",
+    "intent": "application_status"
+  },
+  {
+    "text": "ಅರ್ಜಿ approve ಆಗಿದೆಯಾ",
+    "intent": "application_status"
+  },
+  {
+    "text": "मेरा आवेदन स्टेटस बताइए",
+    "intent": "application_status"
+  },
+  {
+    "text": "मेरा आवेदन अभी लंबित है",
+    "intent": "application_status"
+  },
+  {
+    "text": "आवेदन स्वीकृत हुआ क्या",
+    "intent": "application_status"
+  },
+  {
+    "text": "என் விண்ணப்ப நிலையை பார்க்க வேண்டும்",
+    "intent": "application_status"
+  },
+  {
+    "text": "నా అప్లికేషన్ స్టేటస్ చూడాలి",
+    "intent": "application_status"
+  },
+  {
+    "text": "എന്റെ അപേക്ഷയുടെ നില അറിയണം",
+    "intent": "application_status"
+  },
+  {
+    "text": "what services are available",
+    "intent": "service_search"
+  },
+  {
+    "text": "show me available certificates",
+    "intent": "service_search"
+  },
+  {
+    "text": "which online services can i use",
+    "intent": "service_search"
+  },
+  {
+    "text": "services offered on this portal",
+    "intent": "service_search"
+  },
+  {
+    "text": "is birth certificate service available",
+    "intent": "service_search"
+  },
+  {
+    "text": "find services for students",
+    "intent": "service_search"
+  },
+  {
+    "text": "government services near my taluk",
+    "intent": "service_search"
+  },
+  {
+    "text": "what can i apply for online",
+    "intent": "service_search"
+  },
+  {
+    "text": "list citizen services",
+    "intent": "service_search"
+  },
+  {
+    "text": "ಯಾವ ಸರ್ಕಾರಿ ಸೇವೆಗಳು ಲಭ್ಯವಿವೆ",
+    "intent": "service_search"
+  },
+  {
+    "text": "ಸರ್ಕಾರಿ ಸೇವೆಗಳ ಪಟ್ಟಿ ಕೊಡಿ",
+    "intent": "service_search"
+  },
+  {
+    "text": "ಈ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಯಾವ ಸೇವೆಗಳಿವೆ",
+    "intent": "service_search"
+  },
+  {
+    "text": "सरकारी सेवाओं की सूची बताओ",
+    "intent": "service_search"
+  },
+  {
+    "text": "यहां कौन कौन सी सेवाएं मिलती हैं",
+    "intent": "service_search"
+  },
+  {
+    "text": "கிடைக்கும் அரசு சேவைகள் என்ன",
+    "intent": "service_search"
+  },
+  {
+    "text": "ఏ ప్రభుత్వ సేవలు అందుబాటులో ఉన్నాయి",
+    "intent": "service_search"
+  },
+  {
+    "text": "ഇവിടെ ലഭ്യമായ സേവനങ്ങൾ ഏതൊക്കെ",
+    "intent": "service_search"
+  }
+]

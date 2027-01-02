@@ -1,0 +1,31 @@
+# Secrets & credentials — NEVER commit these
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+serviceAccountKey.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime data & logs
+backend/data/
+KINETICS 2/backend/data/
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
